@@ -1,1737 +1,1418 @@
 {
-  "genre": "EVERYDAY_TECH",
-  "suggested_bgm_mood": "upbeat_curious_tech",
-  "youtube_title": "Mandy's House in GTA 6: Where It Is (and What It Hides)",
-  "youtube_description": "Where is Mandy's house in GTA 6? It's on Peach Palm Drive in Key Lento, a few blocks from Jason's stilt house, and it's the setting of the Chapter 1 mission Pipework. We show how to reach it, what happens inside, and the clues behind a fan theory Rockstar hasn't confirmed (light Chapter 1 spoilers).\n\nCHAPTERS\n0:00 Zero trailers, one big question\n0:37 Key Lento and Jason's stilt house\n1:02 The exact address\n1:24 How to reach it\n1:48 Inside: sink, finger, flirting\n2:34 After Pipework\n2:59 The clues and the fan theory\n3:23 The actress and the verdict\n3:47 Your brain-teaser",
+  "genre": "PARADOX_LOGIC",
+  "suggested_bgm_mood": "minimal_tension",
+  "youtube_title": "OpenAI's Skydive Is 26x Faster—Here's the Hidden Paradox",
+  "youtube_description": "OpenAI just launched Skydive on December 14, 2026—a live audio-visual agent that controls your Mac up to 26x faster using the exact same GPT-6.1 Terra model. Here is how streaming video tokens replace clunky screenshot loops, why real-world speed hits Amdahl's wall, and the three paradoxes reshaping personal computing.\n\n0:00 The 26x Paradox\n0:38 The Sky Blueprint\n1:02 How Skydive Streams Your Screen\n1:42 Human vs Machine: OSWorld 2.1\n2:20 Three Brutal Paradoxes (Speed, Safety, Cost)\n3:10 The End of the 40-Year GUI Era\n3:42 The Interface Arms Race",
   "youtube_tags": [
-    "GTA 6",
-    "GTA 6 Mandy",
-    "Mandy's house GTA 6",
-    "GTA 6 Pipework",
-    "GTA 6 Key Lento",
-    "GTA 6 map",
-    "GTA 6 walkthrough",
-    "Jason Duval",
-    "Brian Heder",
-    "Leonida Keys",
-    "GTA 6 secrets",
-    "Grand Theft Auto VI"
+    "OpenAI Skydive",
+    "GPT-6.1 Terra",
+    "AI computer use",
+    "ChatGPT macOS",
+    "OSWorld 2.1",
+    "Amdahl's Law",
+    "AI agents 2026",
+    "GUI future",
+    "OpenAI Sky",
+    "game theory tech"
   ],
-  "pinned_comment": "Brain-teaser: a neighbor calls Mandy's house a 'revolving door.' Is she (A) a harmless stalker, (B) a red herring, or (C) the Keys' secret serial killer? And what do you think is behind that locked door? Drop your theory below (Chapter 1 spoilers welcome).",
-  "thumbnail_headline": "MANDY'S HOUSE FOUND",
-  "thumbnail_sub_badge": "LOCATION SOLVED",
+  "pinned_comment": "When AI agents can click 26x faster than humans, which equilibrium wins by 2030: (A) Software companies delete buttons and build headless AI-first apps, or (B) Websites add deliberate friction and rate limits to slow bots down? Drop A or B and defend your logic!",
+  "thumbnail_headline": "THE 26X SPEED PARADOX",
+  "thumbnail_sub_badge": "GAME THEORY",
   "scenes": [
     {
       "scene_id": 1,
-      "chapter_title": "THE ZERO-TRAILER MYSTERY",
-      "narration_text": "Zero trailers. Zero screenshots. Yet within hours of GTA 6 launching on November 19th, a character the marketing never showed became a top trend... and everyone's asking one thing: where is Mandy's house?",
+      "chapter_title": "THE 26X PARADOX",
+      "narration_text": "On December 14, 2026, OpenAI launched Skydive... an AI that controls your Mac up to 26 times faster. The twist? OpenAI never upgraded the model's brain to pull it off.",
       "visual_archetype": "KINETIC_MINIMALIST",
       "camera_movement": "slow_zoom_in",
       "hud_metrics": [
         {
-          "label": "Distance to Mandy",
-          "value": "Unknown",
-          "delta": "SEARCHING"
+          "label": "Speed Gain",
+          "value": "26x Fastest",
+          "delta": "+2500%"
         },
         {
-          "label": "Clues Found",
-          "value": "0",
-          "delta": null
+          "label": "Task Time",
+          "value": "2 min",
+          "delta": "FALLING"
+        },
+        {
+          "label": "Bottleneck",
+          "value": "Interface",
+          "delta": "REBUILT"
         }
       ],
       "visual_elements": [
         {
-          "element_type": "stat_card",
-          "headline": "0 trailers",
-          "subtext": "Mandy appeared in no trailer or screenshot before launch",
-          "badge": "PRE-LAUNCH",
-          "highlight_color": "violet"
+          "element_type": "comparison_split",
+          "headline": "Same Model vs 26x Speed",
+          "subtext": "GPT-6.1 Terra unchanged; computer-use stack rebuilt from scratch",
+          "badge": "PARADOX",
+          "highlight_color": "cyan"
         },
         {
-          "element_type": "timeline_milestone",
-          "headline": "Nov 19, 2026",
-          "subtext": "GTA 6 launches worldwide",
-          "badge": null,
+          "element_type": "stat_card",
+          "headline": "Dec 14, 2026",
+          "subtext": "Skydive launches in ChatGPT for macOS",
+          "badge": "LAUNCH",
           "highlight_color": "emerald"
         }
       ],
       "callout_keywords": [
-        "Zero trailers",
-        "top trend",
-        "Mandy's house"
+        "Skydive",
+        "26 times faster",
+        "model's brain"
       ],
       "illustration": {
         "kind": "concept_flow",
         "world": null,
         "flow": {
-          "title": "THE ZERO-TRAILER MYSTERY",
+          "title": "Same Brain, New Pipes",
           "nodes": [
             {
-              "id": "n0",
-              "label": "0 trailers",
-              "sublabel": "",
-              "icon": "circle-dot",
+              "id": "model",
+              "label": "GPT-6.1 Terra",
+              "sublabel": "Unchanged model",
+              "icon": "brain",
               "tier": 1,
               "highlight": false
             },
             {
-              "id": "n1",
-              "label": "Nov 19, 2026",
-              "sublabel": "",
-              "icon": "circle-dot",
+              "id": "stack",
+              "label": "Skydive Stack",
+              "sublabel": "Rebuilt streaming I/O",
+              "icon": "zap",
               "tier": 2,
-              "highlight": false
+              "highlight": true
             },
             {
-              "id": "n2",
-              "label": "Unknown",
-              "sublabel": "",
-              "icon": "circle-help",
+              "id": "speed",
+              "label": "26x Response",
+              "sublabel": "Real-time Mac control",
+              "icon": "cpu",
               "tier": 3,
-              "highlight": false
-            },
-            {
-              "id": "n3",
-              "label": "Zero trailers",
-              "sublabel": "",
-              "icon": "circle-dot",
-              "tier": 4,
               "highlight": true
             }
           ],
           "edges": [
             {
-              "source": "n0",
-              "target": "n1",
-              "label": "",
+              "source": "model",
+              "target": "stack",
+              "label": "same weights",
               "color": "cyan",
               "animate": true
             },
             {
-              "source": "n1",
-              "target": "n2",
-              "label": "",
+              "source": "stack",
+              "target": "speed",
+              "label": "26x faster",
               "color": "emerald",
-              "animate": true
-            },
-            {
-              "source": "n2",
-              "target": "n3",
-              "label": "",
-              "color": "amber",
               "animate": true
             }
           ],
-          "focus_node_id": null,
-          "caption": ""
+          "focus_node_id": "stack",
+          "caption": "OpenAI unlocked 26x faster computer use without swapping the underlying model."
         }
       },
-      "broll_query": "empty movie theater screen",
+      "broll_query": "",
       "start_sec": 0.0,
-      "duration_sec": 12.69,
+      "duration_sec": 11.54,
       "broll_asset": null,
       "broll_attribution": null,
       "broll_source_url": null
     },
     {
       "scene_id": 2,
-      "chapter_title": "THE SHORT ANSWER",
-      "narration_text": "Short answer: Key Lento, on Peach Palm Drive, a few blocks from Jason's house. The long answer involves a blocked sink, what looks like a finger... and a locked door.",
-      "visual_archetype": "NEON_TECHNICAL_HUD",
+      "chapter_title": "WORDS INTO CLICKS",
+      "narration_text": "Skydive sees your live screen, hears your voice, and clicks, types, and navigates every app in real time. Just speak an idea... and watch your desktop build it before you finish talking.",
+      "visual_archetype": "NARRATIVE_STORYBOARD",
       "camera_movement": "pan_right",
       "hud_metrics": [
         {
-          "label": "Distance to Mandy",
-          "value": "A few blocks",
-          "delta": "LOCATED"
+          "label": "Speed Gain",
+          "value": "17x Default",
+          "delta": "LIVE"
         },
         {
-          "label": "Clues Found",
-          "value": "0",
+          "label": "Task Time",
+          "value": "Real-Time",
+          "delta": null
+        },
+        {
+          "label": "Bottleneck",
+          "value": "Speech Pace",
           "delta": null
         }
       ],
       "visual_elements": [
         {
-          "element_type": "map_pin",
-          "headline": "Peach Palm Drive",
-          "subtext": "Key Lento, Leonida Keys",
-          "badge": "THE ANSWER",
+          "element_type": "comparison_split",
+          "headline": "17x vs 26x Tiers",
+          "subtext": "Default speed for all Pro tiers; Fastest exclusive to Pro 500",
+          "badge": "SPEED TIERS",
           "highlight_color": "cyan"
-        },
-        {
-          "element_type": "stat_card",
-          "headline": "A few blocks",
-          "subtext": "from Jason's house",
-          "badge": null,
-          "highlight_color": "amber"
         }
       ],
       "callout_keywords": [
-        "Peach Palm Drive",
-        "Key Lento",
-        "locked door"
+        "live screen",
+        "real time",
+        "finish talking"
       ],
       "illustration": {
         "kind": "concept_flow",
         "world": null,
         "flow": {
-          "title": "THE SHORT ANSWER",
+          "title": "WORDS INTO CLICKS",
           "nodes": [
             {
               "id": "n0",
-              "label": "Peach Palm Drive",
+              "label": "WORDS INTO CLICKS",
               "sublabel": "",
               "icon": "circle-dot",
               "tier": 1,
               "highlight": false
             },
             {
-              "id": "n1",
-              "label": "A few blocks",
+              "id": "nA",
+              "label": "17x",
               "sublabel": "",
               "icon": "circle-dot",
               "tier": 2,
-              "highlight": false
+              "highlight": true
             },
             {
-              "id": "n2",
-              "label": "Key Lento",
+              "id": "nB",
+              "label": "26x Tiers",
               "sublabel": "",
               "icon": "circle-dot",
-              "tier": 3,
-              "highlight": false
-            },
-            {
-              "id": "n3",
-              "label": "locked door",
-              "sublabel": "",
-              "icon": "circle-dot",
-              "tier": 4,
+              "tier": 2,
               "highlight": true
             }
           ],
           "edges": [
             {
               "source": "n0",
-              "target": "n1",
-              "label": "",
-              "color": "cyan",
-              "animate": true
-            },
-            {
-              "source": "n1",
-              "target": "n2",
+              "target": "nA",
               "label": "",
               "color": "emerald",
               "animate": true
             },
             {
-              "source": "n2",
-              "target": "n3",
+              "source": "n0",
+              "target": "nB",
               "label": "",
               "color": "amber",
               "animate": true
             }
           ],
           "focus_node_id": null,
-          "caption": ""
+          "caption": "Default speed for all Pro tiers; Fastest exclusive to Pro 500"
         }
       },
-      "broll_query": "Florida Keys aerial view",
-      "start_sec": 13.11,
-      "duration_sec": 11.54,
+      "broll_query": "macOS desktop computer screen workspace",
+      "start_sec": 11.96,
+      "duration_sec": 12.31,
       "broll_asset": null,
       "broll_attribution": null,
       "broll_source_url": null
     },
     {
       "scene_id": 3,
-      "chapter_title": "THE PIPEWORK MISSION",
-      "narration_text": "Mandy first appears in Chapter 1, during the seventh story mission, Pipework, when Jason's landlord Brian sends him to collect overdue rent. Light spoilers ahead... but you can't find this house without knocking.",
-      "visual_archetype": "NARRATIVE_STORYBOARD",
+      "chapter_title": "THREE HIDDEN TRAPS",
+      "narration_text": "It promises computing at the speed of thought... yet Skydive immediately collides with three brutal paradoxes of speed, safety, and economics that will rewrite how humans use computers forever.",
+      "visual_archetype": "KINETIC_MINIMALIST",
       "camera_movement": "static_focus",
       "hud_metrics": [
         {
-          "label": "Distance to Mandy",
-          "value": "A few blocks",
+          "label": "Speed Gain",
+          "value": "26x Ceiling",
+          "delta": "TESTED"
+        },
+        {
+          "label": "Task Time",
+          "value": "Variable",
           "delta": null
         },
         {
-          "label": "Clues Found",
-          "value": "0",
-          "delta": null
+          "label": "Bottleneck",
+          "value": "3 Paradoxes",
+          "delta": "CRITICAL"
         }
       ],
       "visual_elements": [
         {
-          "element_type": "timeline_milestone",
-          "headline": "Chapter 1 · Mission 7",
-          "subtext": "Pipework: collect Mandy's overdue rent",
-          "badge": "LIGHT SPOILERS",
-          "highlight_color": "cyan"
+          "element_type": "node_network",
+          "headline": "The Skydive Trilemma",
+          "subtext": "Amdahl's Wall vs Safety Pauses vs 9.3x Quota Burn",
+          "badge": "GAME THEORY",
+          "highlight_color": "violet"
         }
       ],
       "callout_keywords": [
-        "Pipework",
-        "seventh story mission",
-        "overdue rent"
+        "speed of thought",
+        "three brutal paradoxes",
+        "computers"
       ],
       "illustration": {
-        "kind": "glyph_world",
-        "world": {
-          "unit_icon": "file",
-          "formation": "queue",
-          "population": 7,
-          "active_fraction": 0.14,
-          "gate_label": "Mandy's door",
-          "section_label": "CHAPTER 1",
-          "headline": "Mission 7: Pipework",
-          "unit_label": "story missions",
-          "active_label": "Pipework",
-          "caption": "Mandy appears in the seventh story mission.",
-          "status": "normal"
-        },
-        "flow": null
+        "kind": "concept_flow",
+        "world": null,
+        "flow": {
+          "title": "Three Collision Points",
+          "nodes": [
+            {
+              "id": "agent",
+              "label": "Skydive Engine",
+              "sublabel": "26x voice-to-click",
+              "icon": "zap",
+              "tier": 1,
+              "highlight": true
+            },
+            {
+              "id": "p1",
+              "label": "Speed Trap",
+              "sublabel": "Amdahl's Law",
+              "icon": "clock",
+              "tier": 2,
+              "highlight": false
+            },
+            {
+              "id": "p2",
+              "label": "Safety Trap",
+              "sublabel": "Forced pauses",
+              "icon": "shield",
+              "tier": 2,
+              "highlight": false
+            },
+            {
+              "id": "p3",
+              "label": "Cost Trap",
+              "sublabel": "9.3x burn rate",
+              "icon": "flame",
+              "tier": 2,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "source": "agent",
+              "target": "p1",
+              "label": "hits web lag",
+              "color": "amber",
+              "animate": true
+            },
+            {
+              "source": "agent",
+              "target": "p2",
+              "label": "needs brakes",
+              "color": "crimson",
+              "animate": true
+            },
+            {
+              "source": "agent",
+              "target": "p3",
+              "label": "drains quota",
+              "color": "violet",
+              "animate": true
+            }
+          ],
+          "focus_node_id": "agent",
+          "caption": "Radical speed triggers counter-intuitive constraints across latency, safety, and pricing."
+        }
       },
       "broll_query": "",
-      "start_sec": 25.07,
-      "duration_sec": 12.69,
+      "start_sec": 24.69,
+      "duration_sec": 11.15,
       "broll_asset": null,
       "broll_attribution": null,
       "broll_source_url": null
     },
     {
       "scene_id": 4,
-      "chapter_title": "WELCOME TO KEY LENTO",
-      "narration_text": "The Leonida Keys are an island chain inspired by the Florida Keys, linked by bridges. Key Lento is the main island, home base for smuggler Brian Heder... and where Jason's story starts.",
-      "visual_archetype": "NEON_TECHNICAL_HUD",
+      "chapter_title": "THE SKY BLUEPRINT",
+      "narration_text": "The seed was planted on October 23, 2025, when OpenAI acquired Software Applications Incorporated, makers of Sky... a floating Mac assistant built to sit directly over every open desktop window.",
+      "visual_archetype": "DOCUMENTARY_ARCHIVE",
       "camera_movement": "slow_zoom_out",
       "hud_metrics": [
         {
-          "label": "Distance to Mandy",
-          "value": "Same island",
+          "label": "Speed Gain",
+          "value": "Origin Era",
+          "delta": "2025"
+        },
+        {
+          "label": "Task Time",
+          "value": "11 min (Old)",
           "delta": null
         },
         {
-          "label": "Clues Found",
-          "value": "0",
-          "delta": null
+          "label": "Bottleneck",
+          "value": "OS Integration",
+          "delta": "SOLVED"
         }
       ],
       "visual_elements": [
         {
-          "element_type": "map_pin",
-          "headline": "Key Lento",
-          "subtext": "Main island of the Leonida Keys",
-          "badge": null,
-          "highlight_color": "cyan"
+          "element_type": "timeline_milestone",
+          "headline": "Oct 23, 2025",
+          "subtext": "OpenAI acquires Software Applications Inc., creators of Sky",
+          "badge": "ORIGIN",
+          "highlight_color": "amber"
         },
         {
-          "element_type": "node_network",
-          "headline": "Leonida Keys",
-          "subtext": "Bridge-linked islands inspired by the Florida Keys",
-          "badge": null,
-          "highlight_color": "emerald"
+          "element_type": "quote_callout",
+          "headline": "An AI that floats over your desktop",
+          "subtext": "Ari Weinstein, Sky Co-Founder",
+          "badge": "VISION",
+          "highlight_color": "cyan"
         }
       ],
       "callout_keywords": [
-        "Leonida Keys",
-        "Key Lento",
-        "Brian Heder"
+        "October 23, 2025",
+        "Sky",
+        "floating Mac assistant"
       ],
       "illustration": {
         "kind": "concept_flow",
         "world": null,
         "flow": {
-          "title": "The Leonida Keys",
+          "title": "THE SKY BLUEPRINT",
           "nodes": [
             {
-              "id": "keys",
-              "label": "Leonida Keys",
-              "sublabel": "Bridge-linked islands",
-              "icon": "map",
+              "id": "n0",
+              "label": "Oct 23, 2025",
+              "sublabel": "",
+              "icon": "circle-dot",
               "tier": 1,
               "highlight": false
             },
             {
-              "id": "lento",
-              "label": "Key Lento",
-              "sublabel": "Main island",
-              "icon": "map-pin",
+              "id": "n1",
+              "label": "An AI that floats over you…",
+              "sublabel": "",
+              "icon": "circle-dot",
               "tier": 2,
+              "highlight": false
+            },
+            {
+              "id": "n2",
+              "label": "Origin Era",
+              "sublabel": "",
+              "icon": "circle-dot",
+              "tier": 3,
+              "highlight": false
+            },
+            {
+              "id": "n3",
+              "label": "11 min (Old)",
+              "sublabel": "",
+              "icon": "circle-dot",
+              "tier": 4,
               "highlight": true
-            },
-            {
-              "id": "brian",
-              "label": "Brian's base",
-              "sublabel": "Smuggling operation",
-              "icon": "ship",
-              "tier": 3,
-              "highlight": false
-            },
-            {
-              "id": "jason",
-              "label": "Jason's stilt house",
-              "sublabel": "Where his story starts",
-              "icon": "home",
-              "tier": 3,
-              "highlight": false
             }
           ],
           "edges": [
             {
-              "source": "keys",
-              "target": "lento",
-              "label": "main island",
+              "source": "n0",
+              "target": "n1",
+              "label": "",
               "color": "cyan",
               "animate": true
             },
             {
-              "source": "lento",
-              "target": "brian",
-              "label": "home base",
-              "color": "amber",
+              "source": "n1",
+              "target": "n2",
+              "label": "",
+              "color": "emerald",
               "animate": true
             },
             {
-              "source": "lento",
-              "target": "jason",
-              "label": "story starts",
-              "color": "emerald",
+              "source": "n2",
+              "target": "n3",
+              "label": "",
+              "color": "amber",
               "animate": true
             }
           ],
-          "focus_node_id": "lento",
-          "caption": "Key Lento is Brian Heder's base and Jason's starting island."
+          "focus_node_id": null,
+          "caption": ""
         }
       },
-      "broll_query": "",
-      "start_sec": 38.18,
-      "duration_sec": 12.31,
+      "broll_query": "Apple MacBook Pro laptop desk",
+      "start_sec": 36.26,
+      "duration_sec": 11.54,
       "broll_asset": null,
       "broll_attribution": null,
       "broll_source_url": null
     },
     {
       "scene_id": 5,
-      "chapter_title": "JASON'S STILT HOUSE",
-      "narration_text": "Jason stays rent-free in a Key Lento stilt house owned by Brian, as long as he handles five repairs and helps with shakedowns. Remember it... because Mandy rents another of Brian's places.",
+      "chapter_title": "THE SCREENSHOT BOTTLENECK",
+      "narration_text": "Old computer-use agents worked like a blindfolded intern using a Polaroid camera. Snap one screenshot, upload it, wait for a decision, click once... then repeat dozens of agonizing times.",
       "visual_archetype": "NEON_TECHNICAL_HUD",
-      "camera_movement": "static_focus",
+      "camera_movement": "slow_zoom_in",
       "hud_metrics": [
         {
-          "label": "Distance to Mandy",
-          "value": "A few blocks",
-          "delta": null
+          "label": "Speed Gain",
+          "value": "1x (Legacy)",
+          "delta": "BASELINE"
         },
         {
-          "label": "Clues Found",
-          "value": "0",
-          "delta": null
+          "label": "Task Time",
+          "value": "11 min",
+          "delta": "SLOW"
+        },
+        {
+          "label": "Bottleneck",
+          "value": "Screenshots",
+          "delta": "CRITICAL"
         }
       ],
       "visual_elements": [
         {
-          "element_type": "map_pin",
-          "headline": "Jason's stilt house",
-          "subtext": "Your anchor point on Key Lento",
-          "badge": null,
-          "highlight_color": "cyan"
-        },
-        {
           "element_type": "stat_card",
-          "headline": "Rent-free",
-          "subtext": "Paid in repairs and shakedown work",
-          "badge": null,
-          "highlight_color": "amber"
+          "headline": "11 Minutes",
+          "subtext": "Average legacy AI desktop task time on OSWorld 2.1",
+          "badge": "LEGACY LOOP",
+          "highlight_color": "crimson"
         }
       ],
       "callout_keywords": [
-        "rent-free",
-        "five repairs",
-        "Mandy rents"
+        "computer-use agents",
+        "screenshot",
+        "click once"
       ],
       "illustration": {
         "kind": "glyph_world",
         "world": {
-          "unit_icon": "gear",
+          "unit_icon": "file",
           "formation": "queue",
-          "population": 5,
-          "active_fraction": 0.0,
-          "gate_label": null,
-          "section_label": "THE SAFEHOUSE",
-          "headline": "5 repairs",
-          "unit_label": "repairs",
-          "active_label": "fixed",
-          "caption": "Deck, bedroom drywall, bedroom paint, roof, front steps.",
-          "status": "normal"
+          "population": 40,
+          "active_fraction": 0.15,
+          "gate_label": "Upload & Think",
+          "section_label": "LEGACY AGENT LOOP",
+          "headline": "40 sequential screenshots",
+          "unit_label": "screenshots",
+          "active_label": "processing",
+          "caption": "Every single click stalled behind a full screenshot round-trip.",
+          "status": "warning"
         },
         "flow": null
       },
       "broll_query": "",
-      "start_sec": 50.91,
-      "duration_sec": 12.31,
+      "start_sec": 48.22,
+      "duration_sec": 11.15,
       "broll_asset": null,
       "broll_attribution": null,
       "broll_source_url": null
     },
     {
       "scene_id": 6,
-      "chapter_title": "THE ADDRESS",
-      "narration_text": "Now the address. Mandy's rental sits on Peach Palm Drive, in Key Lento, Mariana County. One guide puts it slightly north of Jason's house... only a few blocks away.",
+      "chapter_title": "CONTINUOUS STREAMING ENGINE",
+      "narration_text": "Skydive deletes the screenshot loop completely. OpenAI rebuilt its inference stack to stream continuous live desktop video and microphone audio tokens straight into GPT-6.1 Terra... turning turns into a flow.",
       "visual_archetype": "NEON_TECHNICAL_HUD",
       "camera_movement": "pan_right",
       "hud_metrics": [
         {
-          "label": "Distance to Mandy",
-          "value": "A few blocks",
-          "delta": null
+          "label": "Speed Gain",
+          "value": "17x Default",
+          "delta": "+1600%"
         },
         {
-          "label": "Clues Found",
-          "value": "0",
-          "delta": null
+          "label": "Task Time",
+          "value": "2 min",
+          "delta": "DROPPING"
+        },
+        {
+          "label": "Bottleneck",
+          "value": "Live Stream",
+          "delta": "OPTIMIZED"
         }
       ],
       "visual_elements": [
         {
-          "element_type": "map_pin",
-          "headline": "Peach Palm Drive",
-          "subtext": "Key Lento · Mariana County",
-          "badge": null,
-          "highlight_color": "cyan"
-        },
-        {
-          "element_type": "stat_card",
-          "headline": "A few blocks",
-          "subtext": "Slightly north of Jason's house",
-          "badge": null,
-          "highlight_color": "amber"
+          "element_type": "comparison_split",
+          "headline": "Snapshots vs Live Video",
+          "subtext": "Stop-and-go frames replaced by continuous audio-visual tokens",
+          "badge": "ARCHITECTURE",
+          "highlight_color": "emerald"
         }
       ],
       "callout_keywords": [
-        "Peach Palm Drive",
-        "Mariana County",
-        "slightly north"
+        "inference stack",
+        "live desktop video",
+        "GPT-6.1 Terra"
       ],
       "illustration": {
         "kind": "concept_flow",
         "world": null,
         "flow": {
-          "title": "Finding the Address",
+          "title": "Skydive Streaming Pipeline",
           "nodes": [
             {
-              "id": "jason",
-              "label": "Jason's stilt house",
-              "sublabel": "Key Lento",
-              "icon": "home",
+              "id": "vid",
+              "label": "Desktop Video",
+              "sublabel": "Continuous frames",
+              "icon": "monitor",
               "tier": 1,
               "highlight": false
             },
             {
-              "id": "drive",
-              "label": "Peach Palm Drive",
-              "sublabel": "Slightly north",
-              "icon": "route",
-              "tier": 2,
+              "id": "aud",
+              "label": "Mic Audio",
+              "sublabel": "Live voice stream",
+              "icon": "mic",
+              "tier": 1,
               "highlight": false
             },
             {
-              "id": "mandy",
-              "label": "Mandy's house",
-              "sublabel": "Blue, chain-link fence",
-              "icon": "map-pin",
+              "id": "inf",
+              "label": "GPT-6.1 Terra",
+              "sublabel": "Streaming inference",
+              "icon": "brain",
+              "tier": 2,
+              "highlight": true
+            },
+            {
+              "id": "act",
+              "label": "macOS Control",
+              "sublabel": "Cursor & keystrokes",
+              "icon": "mouse-pointer",
               "tier": 3,
               "highlight": true
             }
           ],
           "edges": [
             {
-              "source": "jason",
-              "target": "drive",
-              "label": "north",
+              "source": "vid",
+              "target": "inf",
+              "label": "video tokens",
               "color": "cyan",
               "animate": true
             },
             {
-              "source": "drive",
-              "target": "mandy",
-              "label": "a few blocks",
-              "color": "amber",
+              "source": "aud",
+              "target": "inf",
+              "label": "audio tokens",
+              "color": "violet",
+              "animate": true
+            },
+            {
+              "source": "inf",
+              "target": "act",
+              "label": "real-time actions",
+              "color": "emerald",
               "animate": true
             }
           ],
-          "focus_node_id": "mandy",
-          "caption": "Mandy rents a Brian-owned house on Peach Palm Drive."
+          "focus_node_id": "inf",
+          "caption": "Audio and screen video stream continuously into GPT-6.1 Terra without turn-taking delays."
         }
       },
       "broll_query": "",
-      "start_sec": 63.64,
-      "duration_sec": 11.15,
+      "start_sec": 59.79,
+      "duration_sec": 11.54,
       "broll_asset": null,
       "broll_attribution": null,
       "broll_source_url": null
     },
     {
       "scene_id": 7,
-      "chapter_title": "SPOTTING THE HOUSE",
-      "narration_text": "Look for a blue house with a chain-link fence. Jason arrives at night, as neighbors argue in the street... and one of them calls the place a revolving door.",
-      "visual_archetype": "DOCUMENTARY_ARCHIVE",
+      "chapter_title": "ANTICIPATORY EXECUTION",
+      "narration_text": "Because audio and video stream simultaneously, Skydive does not wait for you to stop talking. It predicts intent mid-sentence, launching step one while your mouth is still describing step three.",
+      "visual_archetype": "KINETIC_MINIMALIST",
       "camera_movement": "slow_zoom_in",
       "hud_metrics": [
         {
-          "label": "Distance to Mandy",
-          "value": "A few blocks",
+          "label": "Speed Gain",
+          "value": "Zero-Wait Start",
+          "delta": "OVERLAPPED"
+        },
+        {
+          "label": "Task Time",
+          "value": "2 min",
           "delta": null
         },
         {
-          "label": "Clues Found",
-          "value": "0",
+          "label": "Bottleneck",
+          "value": "Human Speech",
           "delta": null
         }
       ],
       "visual_elements": [
         {
-          "element_type": "map_pin",
-          "headline": "Blue house",
-          "subtext": "Chain-link fence, Peach Palm Drive",
-          "badge": "LANDMARK",
+          "element_type": "comparison_split",
+          "headline": "Turn-Based vs Mid-Sentence",
+          "subtext": "Executes step one before your spoken request even ends",
+          "badge": "LATENCY HACK",
           "highlight_color": "cyan"
-        },
-        {
-          "element_type": "quote_callout",
-          "headline": "Revolving door",
-          "subtext": "A neighbor on Mandy's house",
-          "badge": null,
-          "highlight_color": "violet"
         }
       ],
       "callout_keywords": [
-        "blue house",
-        "chain-link fence",
-        "revolving door"
+        "stream simultaneously",
+        "mid-sentence",
+        "step one"
       ],
       "illustration": {
         "kind": "concept_flow",
         "world": null,
         "flow": {
-          "title": "SPOTTING THE HOUSE",
+          "title": "Overlapped Voice & Action",
           "nodes": [
             {
-              "id": "n0",
-              "label": "Blue house",
-              "sublabel": "",
-              "icon": "circle-dot",
+              "id": "speak",
+              "label": "User Speaking",
+              "sublabel": "Describing step 3",
+              "icon": "mic",
               "tier": 1,
               "highlight": false
             },
             {
-              "id": "n1",
-              "label": "Revolving door",
-              "sublabel": "",
-              "icon": "circle-dot",
+              "id": "predict",
+              "label": "Intent Parser",
+              "sublabel": "Mid-sentence lock",
+              "icon": "zap",
               "tier": 2,
-              "highlight": false
+              "highlight": true
             },
             {
-              "id": "n2",
-              "label": "A few blocks",
-              "sublabel": "",
-              "icon": "circle-dot",
+              "id": "exec",
+              "label": "Step 1 Live",
+              "sublabel": "Already clicking",
+              "icon": "play",
               "tier": 3,
-              "highlight": false
-            },
-            {
-              "id": "n3",
-              "label": "chain-link fence",
-              "sublabel": "",
-              "icon": "circle-dot",
-              "tier": 4,
               "highlight": true
             }
           ],
           "edges": [
             {
-              "source": "n0",
-              "target": "n1",
-              "label": "",
+              "source": "speak",
+              "target": "predict",
+              "label": "partial audio",
               "color": "cyan",
               "animate": true
             },
             {
-              "source": "n1",
-              "target": "n2",
-              "label": "",
+              "source": "predict",
+              "target": "exec",
+              "label": "early trigger",
               "color": "emerald",
-              "animate": true
-            },
-            {
-              "source": "n2",
-              "target": "n3",
-              "label": "",
-              "color": "amber",
               "animate": true
             }
           ],
-          "focus_node_id": null,
-          "caption": ""
+          "focus_node_id": "predict",
+          "caption": "Execution overlaps with speech instead of waiting for a silence timeout."
         }
       },
-      "broll_query": "blue house chain-link fence",
-      "start_sec": 75.21,
-      "duration_sec": 11.15,
+      "broll_query": "",
+      "start_sec": 71.75,
+      "duration_sec": 11.54,
       "broll_asset": null,
       "broll_attribution": null,
       "broll_source_url": null
     },
     {
       "scene_id": 8,
-      "chapter_title": "BRIAN'S JOB CHAIN",
-      "narration_text": "Brian's early jobs start with Lab Fees, an acid pickup. A few missions later, which can include a car repair and Cal's impound run, rent work leads to Pipework. Order can vary.",
-      "visual_archetype": "NARRATIVE_STORYBOARD",
+      "chapter_title": "HUMAN VS MACHINE MATH",
+      "narration_text": "On the OSWorld 2.1 desktop benchmark, the median human needs 1.6 hours... 96 minutes... to finish complex software workflows. Legacy AI took 11 minutes. Skydive finishes in just two minutes.",
+      "visual_archetype": "KINETIC_MINIMALIST",
       "camera_movement": "static_focus",
       "hud_metrics": [
         {
-          "label": "Distance to Mandy",
-          "value": "A few blocks",
-          "delta": null
+          "label": "Speed Gain",
+          "value": "48x vs Human",
+          "delta": "BENCHMARK"
         },
         {
-          "label": "Clues Found",
-          "value": "0",
+          "label": "Task Time",
+          "value": "2 min",
+          "delta": "-82% vs AI"
+        },
+        {
+          "label": "Bottleneck",
+          "value": "Desktop Apps",
           "delta": null
         }
       ],
       "visual_elements": [
         {
-          "element_type": "timeline_milestone",
-          "headline": "Lab Fees → Pipework",
-          "subtext": "Order of the in-between jobs can vary",
-          "badge": null,
+          "element_type": "comparison_split",
+          "headline": "96 min vs 2 min",
+          "subtext": "Median human vs Skydive on OSWorld 2.1",
+          "badge": "BENCHMARK",
+          "highlight_color": "emerald"
+        },
+        {
+          "element_type": "stat_card",
+          "headline": "11 min → 2 min",
+          "subtext": "5.5x faster than legacy ChatGPT computer use at equal accuracy",
+          "badge": "OSWORLD 2.1",
           "highlight_color": "cyan"
         }
       ],
       "callout_keywords": [
-        "Lab Fees",
-        "Cal's impound run",
-        "Order can vary"
+        "OSWorld 2.1",
+        "96 minutes",
+        "two minutes"
       ],
       "illustration": {
-        "kind": "concept_flow",
-        "world": null,
-        "flow": {
-          "title": "Brian's Job Chain",
-          "nodes": [
-            {
-              "id": "lab",
-              "label": "Lab Fees",
-              "sublabel": "Acid pickup",
-              "icon": "flask-conical",
-              "tier": 1,
-              "highlight": false
-            },
-            {
-              "id": "fix",
-              "label": "Car repair",
-              "sublabel": "Jason's car",
-              "icon": "wrench",
-              "tier": 2,
-              "highlight": false
-            },
-            {
-              "id": "impound",
-              "label": "Cal's impound run",
-              "sublabel": "Retrieve a car",
-              "icon": "car",
-              "tier": 2,
-              "highlight": false
-            },
-            {
-              "id": "pipe",
-              "label": "Pipework",
-              "sublabel": "Mandy's rent",
-              "icon": "droplet",
-              "tier": 3,
-              "highlight": true
-            }
-          ],
-          "edges": [
-            {
-              "source": "lab",
-              "target": "fix",
-              "label": "order can vary",
-              "color": "amber",
-              "animate": true
-            },
-            {
-              "source": "lab",
-              "target": "impound",
-              "label": "order can vary",
-              "color": "amber",
-              "animate": true
-            },
-            {
-              "source": "fix",
-              "target": "pipe",
-              "label": "",
-              "color": "cyan",
-              "animate": true
-            },
-            {
-              "source": "impound",
-              "target": "pipe",
-              "label": "",
-              "color": "cyan",
-              "animate": true
-            }
-          ],
-          "focus_node_id": "pipe",
-          "caption": "Brian's rent work leads to Pipework after a few early jobs."
-        }
+        "kind": "glyph_world",
+        "world": {
+          "unit_icon": "gear",
+          "formation": "rush",
+          "population": 100,
+          "active_fraction": 0.95,
+          "gate_label": "OSWorld 2.1",
+          "section_label": "BENCHMARK THROUGHPUT",
+          "headline": "100 desktop workflows",
+          "unit_label": "workflows",
+          "active_label": "completed",
+          "caption": "Skydive slashes 96-minute human desktop tasks down to roughly two minutes.",
+          "status": "normal"
+        },
+        "flow": null
       },
       "broll_query": "",
-      "start_sec": 86.78,
-      "duration_sec": 12.31,
+      "start_sec": 83.71,
+      "duration_sec": 11.54,
       "broll_asset": null,
       "broll_attribution": null,
       "broll_source_url": null
     },
     {
       "scene_id": 9,
-      "chapter_title": "THE MAP MARKER",
-      "narration_text": "To get there, open the pause menu as Jason and find the marker labeled Collect Mandy's Rent. Follow it on a short drive from the safehouse, and Mandy's waiting outside.",
-      "visual_archetype": "NEON_TECHNICAL_HUD",
+      "chapter_title": "THE SELF-EXPLAINING SCREEN",
+      "narration_text": "Even weirder, Skydive can draw directly on top of your screen. Ask how to build a photo layer mask, and it circles the exact button... turning every app into a tutor.",
+      "visual_archetype": "NARRATIVE_STORYBOARD",
       "camera_movement": "slow_zoom_in",
       "hud_metrics": [
         {
-          "label": "Distance to Mandy",
-          "value": "Short drive",
-          "delta": "EN ROUTE"
+          "label": "Speed Gain",
+          "value": "Instant Guide",
+          "delta": "OVERLAY"
         },
         {
-          "label": "Clues Found",
-          "value": "0",
+          "label": "Task Time",
+          "value": "Zero Search",
           "delta": null
+        },
+        {
+          "label": "Bottleneck",
+          "value": "Learning Curve",
+          "delta": "FALLING"
         }
       ],
       "visual_elements": [
         {
-          "element_type": "map_pin",
-          "headline": "Collect Mandy's Rent",
-          "subtext": "Mission marker, a short drive from the safehouse",
-          "badge": "PAUSE MENU",
+          "element_type": "comparison_split",
+          "headline": "Do It vs Teach Me",
+          "subtext": "Hands-free cursor automation or live on-screen annotations",
+          "badge": "DUAL MODE",
           "highlight_color": "cyan"
+        },
+        {
+          "element_type": "stat_card",
+          "headline": "Live Visual Layer",
+          "subtext": "Draws circles, pointers, and custom-colored notes over any app",
+          "badge": "OVERLAY",
+          "highlight_color": "emerald"
         }
       ],
       "callout_keywords": [
-        "pause menu",
-        "Collect Mandy's Rent",
-        "short drive"
+        "draw directly",
+        "layer mask",
+        "tutor"
       ],
       "illustration": {
         "kind": "concept_flow",
         "world": null,
         "flow": {
-          "title": "Reaching Mandy's House",
+          "title": "THE SELF-EXPLAINING SCREEN",
           "nodes": [
             {
-              "id": "menu",
-              "label": "Pause menu",
-              "sublabel": "Playing as Jason",
-              "icon": "menu",
+              "id": "n0",
+              "label": "THE SELF-EXPLAINING SCREEN",
+              "sublabel": "",
+              "icon": "circle-dot",
               "tier": 1,
               "highlight": false
             },
             {
-              "id": "marker",
-              "label": "Collect Mandy's Rent",
-              "sublabel": "Mission marker",
-              "icon": "map-pin",
+              "id": "nA",
+              "label": "Do It",
+              "sublabel": "",
+              "icon": "circle-dot",
               "tier": 2,
               "highlight": true
             },
             {
-              "id": "drive",
-              "label": "Short drive",
-              "sublabel": "From the safehouse",
-              "icon": "car",
-              "tier": 3,
-              "highlight": false
-            },
-            {
-              "id": "door",
-              "label": "Mandy's door",
-              "sublabel": "She waits outside",
-              "icon": "home",
-              "tier": 4,
-              "highlight": false
+              "id": "nB",
+              "label": "Teach Me",
+              "sublabel": "",
+              "icon": "circle-dot",
+              "tier": 2,
+              "highlight": true
             }
           ],
           "edges": [
             {
-              "source": "menu",
-              "target": "marker",
-              "label": "find",
-              "color": "cyan",
-              "animate": true
-            },
-            {
-              "source": "marker",
-              "target": "drive",
-              "label": "follow",
-              "color": "cyan",
-              "animate": true
-            },
-            {
-              "source": "drive",
-              "target": "door",
-              "label": "arrive",
+              "source": "n0",
+              "target": "nA",
+              "label": "",
               "color": "emerald",
+              "animate": true
+            },
+            {
+              "source": "n0",
+              "target": "nB",
+              "label": "",
+              "color": "amber",
               "animate": true
             }
           ],
-          "focus_node_id": "marker",
-          "caption": "Follow the Collect Mandy's Rent marker straight to her door."
+          "focus_node_id": null,
+          "caption": "Hands-free cursor automation or live on-screen annotations"
         }
       },
-      "broll_query": "",
-      "start_sec": 99.51,
-      "duration_sec": 11.54,
+      "broll_query": "photo editing software interface layers",
+      "start_sec": 95.67,
+      "duration_sec": 11.92,
       "broll_asset": null,
       "broll_attribution": null,
       "broll_source_url": null
     },
     {
       "scene_id": 10,
-      "chapter_title": "NO FIX, NO RENT",
-      "narration_text": "Mandy won't pay a cent until her blocked kitchen sink is fixed. Jason argues a sink is technically a fixture, Brian's problem, not his... but he's already at the door.",
-      "visual_archetype": "NARRATIVE_STORYBOARD",
-      "camera_movement": "static_focus",
+      "chapter_title": "DUAL-CHANNEL STEERING",
+      "narration_text": "Hit Control plus Space from any app to summon Skydive, or Command plus D to swap seamlessly between speaking and typing. Change your mind mid-chart... and it pivots without starting over.",
+      "visual_archetype": "NEON_TECHNICAL_HUD",
+      "camera_movement": "pan_right",
       "hud_metrics": [
         {
-          "label": "Distance to Mandy",
-          "value": "At her door",
-          "delta": "ARRIVED"
+          "label": "Speed Gain",
+          "value": "Adjustable Mouse",
+          "delta": "CUSTOM"
         },
         {
-          "label": "Clues Found",
-          "value": "0",
+          "label": "Task Time",
+          "value": "Zero Reset",
           "delta": null
+        },
+        {
+          "label": "Bottleneck",
+          "value": "Context Switch",
+          "delta": "REMOVED"
         }
       ],
       "visual_elements": [
         {
-          "element_type": "comparison_split",
-          "headline": "Fixture vs. Favor",
-          "subtext": "Jason: Brian's problem · Mandy: no fix, no rent",
-          "badge": null,
-          "highlight_color": "amber"
+          "element_type": "stat_card",
+          "headline": "Control + Space",
+          "subtext": "Summon Skydive over any macOS app",
+          "badge": "SHORTCUT",
+          "highlight_color": "cyan"
+        },
+        {
+          "element_type": "stat_card",
+          "headline": "Command + D",
+          "subtext": "Flip between Voice and Typing mid-task",
+          "badge": "SEAMLESS",
+          "highlight_color": "emerald"
         }
       ],
       "callout_keywords": [
-        "blocked kitchen sink",
-        "fixture",
-        "already at the door"
+        "Control plus Space",
+        "Command plus D",
+        "pivots"
       ],
       "illustration": {
         "kind": "concept_flow",
         "world": null,
         "flow": {
-          "title": "No Fix, No Rent",
+          "title": "Mid-Flight Steering Loop",
           "nodes": [
             {
-              "id": "sink",
-              "label": "Blocked sink",
-              "sublabel": "Mandy's kitchen",
-              "icon": "droplets",
+              "id": "voice",
+              "label": "Voice Prompt",
+              "sublabel": "Natural speech",
+              "icon": "mic",
               "tier": 1,
               "highlight": false
             },
             {
-              "id": "hold",
-              "label": "Rent withheld",
-              "sublabel": "Overdue to Brian",
-              "icon": "coins",
-              "tier": 2,
+              "id": "type",
+              "label": "Typed Edit",
+              "sublabel": "Command + D swap",
+              "icon": "keyboard",
+              "tier": 1,
               "highlight": false
             },
             {
-              "id": "fix",
-              "label": "Jason steps in",
-              "sublabel": "Says it's Brian's problem",
-              "icon": "wrench",
+              "id": "steer",
+              "label": "Live Redirect",
+              "sublabel": "No task restart",
+              "icon": "git-branch",
+              "tier": 2,
+              "highlight": true
+            },
+            {
+              "id": "cursor",
+              "label": "Custom Cursor",
+              "sublabel": "Adjustable speed",
+              "icon": "mouse-pointer",
               "tier": 3,
               "highlight": false
-            },
-            {
-              "id": "paid",
-              "label": "Rent collected",
-              "sublabel": "After the fix",
-              "icon": "check-circle",
-              "tier": 4,
-              "highlight": true
             }
           ],
           "edges": [
             {
-              "source": "sink",
-              "target": "hold",
-              "label": "she refuses",
-              "color": "crimson",
+              "source": "voice",
+              "target": "steer",
+              "label": "interrupt",
+              "color": "cyan",
               "animate": true
             },
             {
-              "source": "hold",
-              "target": "fix",
-              "label": "the deal",
-              "color": "amber",
+              "source": "type",
+              "target": "steer",
+              "label": "refine",
+              "color": "violet",
               "animate": true
             },
             {
-              "source": "fix",
-              "target": "paid",
-              "label": "",
+              "source": "steer",
+              "target": "cursor",
+              "label": "instant pivot",
               "color": "emerald",
               "animate": true
             }
           ],
-          "focus_node_id": "hold",
-          "caption": "Mandy ties Brian's rent to a plumbing favor."
+          "focus_node_id": "steer",
+          "caption": "Switch between voice and text mid-action to redirect the agent without resetting."
         }
       },
       "broll_query": "",
-      "start_sec": 111.47,
-      "duration_sec": 11.54,
+      "start_sec": 108.01,
+      "duration_sec": 11.92,
       "broll_asset": null,
       "broll_attribution": null,
       "broll_source_url": null
     },
     {
       "scene_id": 11,
-      "chapter_title": "THE SINK MINI-GAME",
-      "narration_text": "Inside, grab the plunger from her bathroom, return to the sink, and clear the blockage with R3. Then slide underneath to unblock the pipes, while Mandy keeps flirting.",
-      "visual_archetype": "NEON_TECHNICAL_HUD",
+      "chapter_title": "PARADOX ONE: AMDAHL'S WALL",
+      "narration_text": "Now here is Paradox One. If Skydive reacts 26 times faster, why do full tasks only run 5.5 times quicker? Because the bottleneck moved from the AI's brain to slow websites.",
+      "visual_archetype": "KINETIC_MINIMALIST",
       "camera_movement": "slow_zoom_in",
       "hud_metrics": [
         {
-          "label": "Distance to Mandy",
-          "value": "Inside",
-          "delta": null
+          "label": "Speed Gain",
+          "value": "5.5x Real-World",
+          "delta": "CAPPED"
         },
         {
-          "label": "Clues Found",
-          "value": "0",
-          "delta": null
+          "label": "Task Time",
+          "value": "2 min",
+          "delta": "UI-BOUND"
+        },
+        {
+          "label": "Bottleneck",
+          "value": "Slow Websites",
+          "delta": "CRITICAL"
         }
       ],
       "visual_elements": [
         {
-          "element_type": "stat_card",
-          "headline": "R3",
-          "subtext": "Clears the sink in the mini-game",
-          "badge": null,
-          "highlight_color": "cyan"
+          "element_type": "comparison_split",
+          "headline": "26x Brain vs 5.5x Task",
+          "subtext": "Amdahl's Law: an agent cannot click faster than a page loads",
+          "badge": "PARADOX 1",
+          "highlight_color": "amber"
         }
       ],
       "callout_keywords": [
-        "plunger",
-        "R3",
-        "unblock the pipes"
+        "Paradox One",
+        "5.5 times quicker",
+        "slow websites"
       ],
       "illustration": {
-        "kind": "concept_flow",
-        "world": null,
-        "flow": {
-          "title": "The Sink Mini-Game",
-          "nodes": [
-            {
-              "id": "bath",
-              "label": "Bathroom",
-              "sublabel": "Grab the plunger",
-              "icon": "bath",
-              "tier": 1,
-              "highlight": false
-            },
-            {
-              "id": "sink",
-              "label": "Kitchen sink",
-              "sublabel": "Clear it with R3",
-              "icon": "droplets",
-              "tier": 2,
-              "highlight": false
-            },
-            {
-              "id": "pipes",
-              "label": "Under the sink",
-              "sublabel": "Unblock the pipes",
-              "icon": "wrench",
-              "tier": 3,
-              "highlight": true
-            },
-            {
-              "id": "done",
-              "label": "Job done",
-              "sublabel": "Collect the rent",
-              "icon": "check-circle",
-              "tier": 4,
-              "highlight": false
-            }
-          ],
-          "edges": [
-            {
-              "source": "bath",
-              "target": "sink",
-              "label": "plunger",
-              "color": "cyan",
-              "animate": true
-            },
-            {
-              "source": "sink",
-              "target": "pipes",
-              "label": "R3",
-              "color": "cyan",
-              "animate": true
-            },
-            {
-              "source": "pipes",
-              "target": "done",
-              "label": "",
-              "color": "emerald",
-              "animate": true
-            }
-          ],
-          "focus_node_id": "pipes",
-          "caption": "A short unblocking mini-game, with Mandy flirting throughout."
-        }
+        "kind": "glyph_world",
+        "world": {
+          "unit_icon": "request",
+          "formation": "jam",
+          "population": 260,
+          "active_fraction": 0.21,
+          "gate_label": "App & Web Latency",
+          "section_label": "AMDAHL'S BOTTLENECK",
+          "headline": "260 rapid AI actions",
+          "unit_label": "actions",
+          "active_label": "cleared",
+          "caption": "26x faster AI reactions jam behind slow web servers and app rate limits.",
+          "status": "warning"
+        },
+        "flow": null
       },
       "broll_query": "",
-      "start_sec": 123.43,
-      "duration_sec": 10.77,
+      "start_sec": 120.35,
+      "duration_sec": 11.92,
       "broll_asset": null,
       "broll_attribution": null,
       "broll_source_url": null
     },
     {
       "scene_id": 12,
-      "chapter_title": "SOMETHING IN THE DRAIN",
-      "narration_text": "Then comes the twist. Out of the blockage comes something that looks a lot like a finger. Jason reacts with confusion... and Mandy snatches it away before anyone gets a good look.",
-      "visual_archetype": "KINETIC_MINIMALIST",
-      "camera_movement": "slow_zoom_in",
+      "chapter_title": "PARADOX TWO: ENGINEERED SLOWNESS",
+      "narration_text": "Paradox Two is even trickier. At 26 times speed, one hallucinated click could nuke your inbox before you blink. So OpenAI engineered deliberate pauses... slowing Skydive down to keep you safe.",
+      "visual_archetype": "NEON_TECHNICAL_HUD",
+      "camera_movement": "static_focus",
       "hud_metrics": [
         {
-          "label": "Distance to Mandy",
-          "value": "Inside",
+          "label": "Speed Gain",
+          "value": "Braked on Risk",
+          "delta": "SAFETY"
+        },
+        {
+          "label": "Task Time",
+          "value": "+Pause Buffer",
           "delta": null
         },
         {
-          "label": "Clues Found",
-          "value": "1",
-          "delta": "+1"
+          "label": "Bottleneck",
+          "value": "Safety Probe",
+          "delta": "ACTIVE"
         }
       ],
       "visual_elements": [
         {
           "element_type": "stat_card",
-          "headline": "Clue #1",
-          "subtext": "Finger-like object in the drain",
-          "badge": "UNEXPLAINED",
+          "headline": "Double-Tap Escape",
+          "subtext": "Instant eject, or just move your mouse—human input always wins",
+          "badge": "KILL SWITCH",
           "highlight_color": "crimson"
+        },
+        {
+          "element_type": "comparison_split",
+          "headline": "Speed vs Safety",
+          "subtext": "Faster execution forces mandatory human-reaction buffers",
+          "badge": "PARADOX 2",
+          "highlight_color": "amber"
         }
       ],
       "callout_keywords": [
-        "twist",
-        "finger",
-        "snatches it away"
+        "Paradox Two",
+        "hallucinated click",
+        "deliberate pauses"
       ],
       "illustration": {
         "kind": "concept_flow",
         "world": null,
         "flow": {
-          "title": "SOMETHING IN THE DRAIN",
+          "title": "Two-Tier Safety Brake",
           "nodes": [
             {
-              "id": "n0",
-              "label": "Clue #1",
-              "sublabel": "",
-              "icon": "circle-dot",
+              "id": "fast",
+              "label": "26x Action",
+              "sublabel": "Delete or send",
+              "icon": "zap",
               "tier": 1,
               "highlight": false
             },
             {
-              "id": "n1",
-              "label": "Inside",
-              "sublabel": "",
-              "icon": "circle-dot",
+              "id": "probe",
+              "label": "Safety Probe",
+              "sublabel": "Synchronous check",
+              "icon": "shield",
               "tier": 2,
-              "highlight": false
-            },
-            {
-              "id": "n2",
-              "label": "twist",
-              "sublabel": "",
-              "icon": "circle-dot",
-              "tier": 3,
-              "highlight": false
-            },
-            {
-              "id": "n3",
-              "label": "finger",
-              "sublabel": "",
-              "icon": "circle-dot",
-              "tier": 4,
               "highlight": true
+            },
+            {
+              "id": "pause",
+              "label": "Forced Pause",
+              "sublabel": "Multi-second wait",
+              "icon": "clock",
+              "tier": 3,
+              "highlight": true
+            },
+            {
+              "id": "eject",
+              "label": "Human Override",
+              "sublabel": "Mouse or Esc x2",
+              "icon": "user",
+              "tier": 4,
+              "highlight": false
             }
           ],
           "edges": [
             {
-              "source": "n0",
-              "target": "n1",
-              "label": "",
-              "color": "cyan",
+              "source": "fast",
+              "target": "probe",
+              "label": "flagged risk",
+              "color": "crimson",
               "animate": true
             },
             {
-              "source": "n1",
-              "target": "n2",
-              "label": "",
-              "color": "emerald",
-              "animate": true
-            },
-            {
-              "source": "n2",
-              "target": "n3",
-              "label": "",
+              "source": "probe",
+              "target": "pause",
+              "label": "inject delay",
               "color": "amber",
+              "animate": true
+            },
+            {
+              "source": "pause",
+              "target": "eject",
+              "label": "human wins",
+              "color": "emerald",
               "animate": true
             }
           ],
-          "focus_node_id": null,
-          "caption": ""
+          "focus_node_id": "pause",
+          "caption": "Superhuman click speed requires deliberate friction before irreversible actions."
         }
       },
-      "broll_query": "kitchen sink drain pipe",
-      "start_sec": 134.62,
-      "duration_sec": 12.31,
+      "broll_query": "",
+      "start_sec": 132.69,
+      "duration_sec": 11.92,
       "broll_asset": null,
       "broll_attribution": null,
       "broll_source_url": null
     },
     {
       "scene_id": 13,
-      "chapter_title": "NO ROMANCE PATH",
-      "narration_text": "Mandy even admits she keeps breaking appliances to get Jason over, and hints they were destined to marry. He calls her a stalker, and nothing you do unlocks a romance.",
+      "chapter_title": "PARADOX THREE: THE QUOTA BURN",
+      "narration_text": "And Paradox Three hits your wallet. Pro 500 gives 25 weekly hours at Default speed. Flip on Fastest mode, and your quota vaporizes 9.3 times quicker... shrinking to just 2.7 hours.",
       "visual_archetype": "KINETIC_MINIMALIST",
-      "camera_movement": "static_focus",
+      "camera_movement": "slow_zoom_out",
       "hud_metrics": [
         {
-          "label": "Distance to Mandy",
-          "value": "Inside",
-          "delta": null
+          "label": "Speed Gain",
+          "value": "26x vs 17x",
+          "delta": "+53% FASTER"
         },
         {
-          "label": "Clues Found",
-          "value": "1",
-          "delta": null
+          "label": "Task Time",
+          "value": "2.7 hrs/wk Cap",
+          "delta": "-89% QUOTA"
+        },
+        {
+          "label": "Bottleneck",
+          "value": "9.3x Burn",
+          "delta": "CRITICAL"
         }
       ],
       "visual_elements": [
         {
           "element_type": "comparison_split",
-          "headline": "She flirts vs. He refuses",
-          "subtext": "No romance path with Mandy",
-          "badge": null,
-          "highlight_color": "amber"
+          "headline": "25 hrs vs 2.7 hrs",
+          "subtext": "Pro 500 weekly allowance: Default vs Fastest mode",
+          "badge": "PARADOX 3",
+          "highlight_color": "crimson"
         },
         {
-          "element_type": "quote_callout",
-          "headline": "Stalker",
-          "subtext": "What Jason calls her",
-          "badge": null,
-          "highlight_color": "crimson"
+          "element_type": "stat_card",
+          "headline": "9.3x Quota Burn",
+          "subtext": "Shared with ChatGPT & Codex—drains even while listening",
+          "badge": "ECONOMICS",
+          "highlight_color": "amber"
         }
       ],
       "callout_keywords": [
-        "breaking appliances",
-        "stalker",
-        "romance"
+        "Paradox Three",
+        "9.3 times quicker",
+        "2.7 hours"
       ],
       "illustration": {
         "kind": "concept_flow",
         "world": null,
         "flow": {
-          "title": "NO ROMANCE PATH",
+          "title": "Shared Weekly Quota Drain",
           "nodes": [
             {
-              "id": "n0",
-              "label": "NO ROMANCE PATH",
-              "sublabel": "",
-              "icon": "circle-dot",
+              "id": "pool",
+              "label": "Shared Quota",
+              "sublabel": "ChatGPT + Codex",
+              "icon": "database",
               "tier": 1,
               "highlight": false
             },
             {
-              "id": "nA",
-              "label": "She flirts",
-              "sublabel": "",
-              "icon": "circle-dot",
+              "id": "p100",
+              "label": "Pro 100 / Biz",
+              "sublabel": "5 hrs/wk Default",
+              "icon": "gauge",
               "tier": 2,
-              "highlight": true
+              "highlight": false
             },
             {
-              "id": "nB",
-              "label": "He refuses",
-              "sublabel": "",
-              "icon": "circle-dot",
+              "id": "p500d",
+              "label": "Pro 500 Default",
+              "sublabel": "25 hrs/wk (17x)",
+              "icon": "zap",
               "tier": 2,
+              "highlight": false
+            },
+            {
+              "id": "p500f",
+              "label": "Pro 500 Fastest",
+              "sublabel": "2.7 hrs/wk (26x)",
+              "icon": "flame",
+              "tier": 3,
               "highlight": true
             }
           ],
           "edges": [
             {
-              "source": "n0",
-              "target": "nA",
-              "label": "",
+              "source": "pool",
+              "target": "p100",
+              "label": "100% spend",
+              "color": "cyan",
+              "animate": true
+            },
+            {
+              "source": "pool",
+              "target": "p500d",
+              "label": "1x burn",
               "color": "emerald",
               "animate": true
             },
             {
-              "source": "n0",
-              "target": "nB",
-              "label": "",
-              "color": "amber",
+              "source": "p500d",
+              "target": "p500f",
+              "label": "9.3x burn",
+              "color": "crimson",
               "animate": true
             }
           ],
-          "focus_node_id": null,
-          "caption": "No romance path with Mandy"
+          "focus_node_id": "p500f",
+          "caption": "Jumping from 17x to 26x speed multiplies compute burn by over nine times."
         }
       },
-      "broll_query": "broken washing machine",
-      "start_sec": 147.35,
-      "duration_sec": 11.54,
+      "broll_query": "",
+      "start_sec": 145.03,
+      "duration_sec": 11.92,
       "broll_asset": null,
       "broll_attribution": null,
       "broll_source_url": null
     },
     {
       "scene_id": 14,
-      "chapter_title": "PIPEWORK ENDS",
-      "narration_text": "Eventually she demands he leave. Jason collects the rent, heads outside, and Brian calls as he leaves. Pipework ends... but you can return to the house, and that's where things get interesting.",
-      "visual_archetype": "NEON_TECHNICAL_HUD",
+      "chapter_title": "THE WALLED ROLLOUT",
+      "narration_text": "At launch, Skydive only runs on macOS, locking out Windows users and excluding Pro subscribers across the European Economic Area, the UK, and Switzerland while regulations and local drivers catch up.",
+      "visual_archetype": "DOCUMENTARY_ARCHIVE",
       "camera_movement": "pan_right",
       "hud_metrics": [
         {
-          "label": "Distance to Mandy",
-          "value": "Leaving",
+          "label": "Speed Gain",
+          "value": "macOS Only",
+          "delta": "LAUNCH"
+        },
+        {
+          "label": "Task Time",
+          "value": "5–25 hrs/wk",
           "delta": null
         },
         {
-          "label": "Clues Found",
-          "value": "1",
-          "delta": null
+          "label": "Bottleneck",
+          "value": "OS & Policy",
+          "delta": "GATED"
         }
       ],
       "visual_elements": [
         {
-          "element_type": "timeline_milestone",
-          "headline": "Pipework complete",
-          "subtext": "The house stays open to revisit",
-          "badge": null,
-          "highlight_color": "emerald"
-        }
-      ],
-      "callout_keywords": [
-        "collects the rent",
-        "Brian calls",
-        "return to the house"
-      ],
-      "illustration": {
-        "kind": "concept_flow",
-        "world": null,
-        "flow": {
-          "title": "Pipework Ends",
-          "nodes": [
-            {
-              "id": "rent",
-              "label": "Collect the rent",
-              "sublabel": "From Mandy",
-              "icon": "coins",
-              "tier": 1,
-              "highlight": false
-            },
-            {
-              "id": "out",
-              "label": "Head outside",
-              "sublabel": "Short exchange",
-              "icon": "door-open",
-              "tier": 2,
-              "highlight": false
-            },
-            {
-              "id": "call",
-              "label": "Brian calls",
-              "sublabel": "As you leave",
-              "icon": "phone",
-              "tier": 3,
-              "highlight": false
-            },
-            {
-              "id": "end",
-              "label": "Pipework complete",
-              "sublabel": "House stays revisitable",
-              "icon": "flag",
-              "tier": 4,
-              "highlight": true
-            }
-          ],
-          "edges": [
-            {
-              "source": "rent",
-              "target": "out",
-              "label": "",
-              "color": "cyan",
-              "animate": true
-            },
-            {
-              "source": "out",
-              "target": "call",
-              "label": "",
-              "color": "cyan",
-              "animate": true
-            },
-            {
-              "source": "call",
-              "target": "end",
-              "label": "mission over",
-              "color": "emerald",
-              "animate": true
-            }
-          ],
-          "focus_node_id": "end",
-          "caption": "Brian's call closes the mission, but the house stays open."
-        }
-      },
-      "broll_query": "",
-      "start_sec": 159.31,
-      "duration_sec": 12.31,
-      "broll_asset": null,
-      "broll_attribution": null,
-      "broll_source_url": null
-    },
-    {
-      "scene_id": 15,
-      "chapter_title": "MANDY AFTER PIPEWORK",
-      "narration_text": "After Pipework, Mandy texts Jason that she knows he wants her. Later, before the Coming Home mission, she says she's moved on... and one guide reports another event if you pass her house.",
-      "visual_archetype": "NARRATIVE_STORYBOARD",
-      "camera_movement": "slow_zoom_out",
-      "hud_metrics": [
-        {
-          "label": "Distance to Mandy",
-          "value": "Revisitable",
-          "delta": null
+          "element_type": "map_pin",
+          "headline": "EEA, UK & Switzerland",
+          "subtext": "Pro rollout paused at launch; Business Premium live globally",
+          "badge": "GEO-GATED",
+          "highlight_color": "amber"
         },
-        {
-          "label": "Clues Found",
-          "value": "1",
-          "delta": null
-        }
-      ],
-      "visual_elements": [
-        {
-          "element_type": "timeline_milestone",
-          "headline": "Before Coming Home",
-          "subtext": "She says she's moved on",
-          "badge": null,
-          "highlight_color": "violet"
-        }
-      ],
-      "callout_keywords": [
-        "texts Jason",
-        "Coming Home",
-        "moved on"
-      ],
-      "illustration": {
-        "kind": "concept_flow",
-        "world": null,
-        "flow": {
-          "title": "Mandy After Pipework",
-          "nodes": [
-            {
-              "id": "end",
-              "label": "Pipework ends",
-              "sublabel": "Rent collected",
-              "icon": "flag",
-              "tier": 1,
-              "highlight": false
-            },
-            {
-              "id": "text",
-              "label": "Text message",
-              "sublabel": "She knows he wants her",
-              "icon": "message-square",
-              "tier": 2,
-              "highlight": false
-            },
-            {
-              "id": "talk",
-              "label": "Later encounter",
-              "sublabel": "Says she's moved on",
-              "icon": "user",
-              "tier": 3,
-              "highlight": true
-            },
-            {
-              "id": "home",
-              "label": "Coming Home",
-              "sublabel": "Story mission",
-              "icon": "home",
-              "tier": 4,
-              "highlight": false
-            }
-          ],
-          "edges": [
-            {
-              "source": "end",
-              "target": "text",
-              "label": "after",
-              "color": "cyan",
-              "animate": true
-            },
-            {
-              "source": "text",
-              "target": "talk",
-              "label": "later",
-              "color": "amber",
-              "animate": true
-            },
-            {
-              "source": "talk",
-              "target": "home",
-              "label": "before",
-              "color": "cyan",
-              "animate": true
-            }
-          ],
-          "focus_node_id": "talk",
-          "caption": "Mandy keeps resurfacing after the sink job."
-        }
-      },
-      "broll_query": "",
-      "start_sec": 172.04,
-      "duration_sec": 12.69,
-      "broll_asset": null,
-      "broll_attribution": null,
-      "broll_source_url": null
-    },
-    {
-      "scene_id": 16,
-      "chapter_title": "THE SUSPICION MAP",
-      "narration_text": "Add it up: a finger-like object in the sink, a locked door, a car trunk with tools and sharp objects, and a woman who seems to know a lot about Jason.",
-      "visual_archetype": "NEON_TECHNICAL_HUD",
-      "camera_movement": "slow_zoom_in",
-      "hud_metrics": [
-        {
-          "label": "Distance to Mandy",
-          "value": "Revisitable",
-          "delta": null
-        },
-        {
-          "label": "Clues Found",
-          "value": "4",
-          "delta": "+3"
-        },
-        {
-          "label": "Rockstar Confirmed",
-          "value": "NO",
-          "delta": null
-        }
-      ],
-      "visual_elements": [
         {
           "element_type": "stat_card",
-          "headline": "4 clues",
-          "subtext": "Finger-like object, locked door, trunk tools, knows Jason",
-          "badge": null,
+          "headline": "Pro 100 / 200 / 500",
+          "subtext": "5, 10, or 25 weekly hours; Free, Go, Plus & Windows excluded",
+          "badge": "ACCESS",
           "highlight_color": "crimson"
-        },
-        {
-          "element_type": "node_network",
-          "headline": "Clue network",
-          "subtext": "4 clues feed 1 unconfirmed theory",
-          "badge": null,
-          "highlight_color": "violet"
         }
       ],
       "callout_keywords": [
-        "locked door",
-        "sharp objects",
-        "know a lot"
+        "macOS",
+        "Windows users",
+        "European Economic Area"
       ],
       "illustration": {
-        "kind": "concept_flow",
-        "world": null,
-        "flow": {
-          "title": "The Suspicion Map",
-          "nodes": [
-            {
-              "id": "c1",
-              "label": "Finger-like object",
-              "sublabel": "In the sink",
-              "icon": "hand",
-              "tier": 1,
-              "highlight": false
-            },
-            {
-              "id": "c2",
-              "label": "Locked door",
-              "sublabel": "Inside her house",
-              "icon": "lock",
-              "tier": 1,
-              "highlight": false
-            },
-            {
-              "id": "c3",
-              "label": "Car trunk",
-              "sublabel": "Tools, sharp objects",
-              "icon": "car",
-              "tier": 1,
-              "highlight": false
-            },
-            {
-              "id": "c4",
-              "label": "Knows Jason",
-              "sublabel": "A lot about him",
-              "icon": "eye",
-              "tier": 1,
-              "highlight": false
-            },
-            {
-              "id": "theory",
-              "label": "Serial-killer theory",
-              "sublabel": "Fan speculation",
-              "icon": "alert-triangle",
-              "tier": 2,
-              "highlight": true
-            },
-            {
-              "id": "status",
-              "label": "Rockstar: unconfirmed",
-              "sublabel": "No official word",
-              "icon": "help-circle",
-              "tier": 3,
-              "highlight": false
-            }
-          ],
-          "edges": [
-            {
-              "source": "c1",
-              "target": "theory",
-              "label": "",
-              "color": "crimson",
-              "animate": true
-            },
-            {
-              "source": "c2",
-              "target": "theory",
-              "label": "",
-              "color": "crimson",
-              "animate": true
-            },
-            {
-              "source": "c3",
-              "target": "theory",
-              "label": "",
-              "color": "crimson",
-              "animate": true
-            },
-            {
-              "source": "c4",
-              "target": "theory",
-              "label": "",
-              "color": "crimson",
-              "animate": true
-            },
-            {
-              "source": "theory",
-              "target": "status",
-              "label": "no confirmation",
-              "color": "amber",
-              "animate": true
-            }
-          ],
-          "focus_node_id": "theory",
-          "caption": "Four odd clues feed a fan theory the game hasn't confirmed."
-        }
+        "kind": "glyph_world",
+        "world": {
+          "unit_icon": "person",
+          "formation": "field",
+          "population": 1000,
+          "active_fraction": 0.15,
+          "gate_label": null,
+          "section_label": "DAY-ONE ELIGIBILITY",
+          "headline": "Only a narrow slice gets access",
+          "unit_label": "users",
+          "active_label": "eligible",
+          "caption": "Launch access requires macOS plus a Pro or Business Premium tier.",
+          "status": "warning"
+        },
+        "flow": null
       },
       "broll_query": "",
-      "start_sec": 185.15,
+      "start_sec": 157.37,
       "duration_sec": 11.92,
       "broll_asset": null,
       "broll_attribution": null,
       "broll_source_url": null
     },
     {
-      "scene_id": 17,
-      "chapter_title": "FAN THEORY ONLY",
-      "narration_text": "But here's the catch: it's a fan theory, not a reveal. Rockstar hasn't confirmed anything, and the clues alone don't prove Mandy is a killer. Treat it as a mystery, not a fact.",
-      "visual_archetype": "KINETIC_MINIMALIST",
-      "camera_movement": "static_focus",
+      "scene_id": 15,
+      "chapter_title": "THE GUI INVERSION",
+      "narration_text": "Still, zoom out. For forty years, humans memorized menus, icons, and shortcuts just to translate thoughts for machines. Skydive flips that arrow... forcing the computer to learn human language instead.",
+      "visual_archetype": "DOCUMENTARY_ARCHIVE",
+      "camera_movement": "slow_zoom_in",
       "hud_metrics": [
         {
-          "label": "Distance to Mandy",
-          "value": "Revisitable",
+          "label": "Speed Gain",
+          "value": "Paradigm Shift",
+          "delta": "1984 → 2026"
+        },
+        {
+          "label": "Task Time",
+          "value": "Seconds",
           "delta": null
         },
         {
-          "label": "Clues Found",
-          "value": "4",
-          "delta": null
-        },
-        {
-          "label": "Rockstar Confirmed",
-          "value": "NO",
-          "delta": "FAN THEORY"
+          "label": "Bottleneck",
+          "value": "Human Intent",
+          "delta": "INVERTED"
         }
       ],
       "visual_elements": [
         {
-          "element_type": "stat_card",
-          "headline": "UNCONFIRMED",
-          "subtext": "Fan theory only; Rockstar hasn't confirmed it",
-          "badge": null,
-          "highlight_color": "amber"
-        },
-        {
           "element_type": "comparison_split",
-          "headline": "Clues vs. Proof",
-          "subtext": "Suspicious, but not conclusive",
-          "badge": null,
-          "highlight_color": "amber"
+          "headline": "1984 vs 2026",
+          "subtext": "Humans learn menus vs computers learn spoken intent",
+          "badge": "INFLECTION",
+          "highlight_color": "emerald"
         }
       ],
       "callout_keywords": [
-        "fan theory",
-        "hasn't confirmed",
-        "mystery"
+        "forty years",
+        "flips that arrow",
+        "human language"
       ],
       "illustration": {
         "kind": "concept_flow",
         "world": null,
         "flow": {
-          "title": "FAN THEORY ONLY",
+          "title": "THE GUI INVERSION",
           "nodes": [
             {
               "id": "n0",
-              "label": "FAN THEORY ONLY",
+              "label": "THE GUI INVERSION",
               "sublabel": "",
-              "icon": "lightbulb",
+              "icon": "circle-dot",
               "tier": 1,
               "highlight": false
             },
             {
               "id": "nA",
-              "label": "Clues",
+              "label": "1984",
               "sublabel": "",
               "icon": "circle-dot",
               "tier": 2,
@@ -1739,7 +1420,7 @@
             },
             {
               "id": "nB",
-              "label": "Proof",
+              "label": "2026",
               "sublabel": "",
               "icon": "circle-dot",
               "tier": 2,
@@ -1763,380 +1444,291 @@
             }
           ],
           "focus_node_id": null,
-          "caption": "Suspicious, but not conclusive"
+          "caption": "Humans learn menus vs computers learn spoken intent"
         }
       },
-      "broll_query": "detective evidence board",
-      "start_sec": 197.49,
-      "duration_sec": 12.69,
+      "broll_query": "1984 Apple Macintosh computer mouse",
+      "start_sec": 169.71,
+      "duration_sec": 11.54,
+      "broll_asset": null,
+      "broll_attribution": null,
+      "broll_source_url": null
+    },
+    {
+      "scene_id": 16,
+      "chapter_title": "FROM OPERATOR TO DIRECTOR",
+      "narration_text": "Your job at a keyboard shifts from bricklayer to architect. Repetitive chores like exporting reports, renaming forty files, and resizing graphics vanish... leaving humans to supervise, judge, and steer direction.",
+      "visual_archetype": "NARRATIVE_STORYBOARD",
+      "camera_movement": "pan_right",
+      "hud_metrics": [
+        {
+          "label": "Speed Gain",
+          "value": "Delegated",
+          "delta": "SUPERVISED"
+        },
+        {
+          "label": "Task Time",
+          "value": "-78% Chores",
+          "delta": "SAVED"
+        },
+        {
+          "label": "Bottleneck",
+          "value": "Judgment",
+          "delta": "HUMAN"
+        }
+      ],
+      "visual_elements": [
+        {
+          "element_type": "comparison_split",
+          "headline": "Bricklayer vs Architect",
+          "subtext": "AI handles clicks & exports; humans own creative judgment",
+          "badge": "NEW ROLE",
+          "highlight_color": "cyan"
+        }
+      ],
+      "callout_keywords": [
+        "bricklayer to architect",
+        "forty files",
+        "supervise"
+      ],
+      "illustration": {
+        "kind": "glyph_world",
+        "world": {
+          "unit_icon": "file",
+          "formation": "scatter",
+          "population": 40,
+          "active_fraction": 1.0,
+          "gate_label": null,
+          "section_label": "DELEGATED EXECUTION",
+          "headline": "40 routine files processed",
+          "unit_label": "files",
+          "active_label": "automated",
+          "caption": "Low-judgment desktop chores fan out autonomously while you direct outcomes.",
+          "status": "normal"
+        },
+        "flow": null
+      },
+      "broll_query": "",
+      "start_sec": 181.67,
+      "duration_sec": 11.54,
+      "broll_asset": null,
+      "broll_attribution": null,
+      "broll_source_url": null
+    },
+    {
+      "scene_id": 17,
+      "chapter_title": "THE DISAPPEARING INTERFACE",
+      "narration_text": "Every button on your screen was designed for slow human eyes and ten clumsy fingers. Once real-time agents drive our software, the interface itself stops being a tool... and becomes a bottleneck.",
+      "visual_archetype": "NEON_TECHNICAL_HUD",
+      "camera_movement": "slow_zoom_out",
+      "hud_metrics": [
+        {
+          "label": "Speed Gain",
+          "value": "Post-GUI Era",
+          "delta": "EMERGING"
+        },
+        {
+          "label": "Task Time",
+          "value": "Near-Zero",
+          "delta": null
+        },
+        {
+          "label": "Bottleneck",
+          "value": "Visual Menus",
+          "delta": "OBSOLETE"
+        }
+      ],
+      "visual_elements": [
+        {
+          "element_type": "quote_callout",
+          "headline": "The Last OS Is No OS",
+          "subtext": "When agents read screens, buttons become legacy friction",
+          "badge": "THE VERDICT",
+          "highlight_color": "violet"
+        }
+      ],
+      "callout_keywords": [
+        "human eyes",
+        "real-time agents",
+        "bottleneck"
+      ],
+      "illustration": {
+        "kind": "concept_flow",
+        "world": null,
+        "flow": {
+          "title": "The Legacy GUI Tax",
+          "nodes": [
+            {
+              "id": "intent",
+              "label": "Human Goal",
+              "sublabel": "Natural language",
+              "icon": "user",
+              "tier": 1,
+              "highlight": false
+            },
+            {
+              "id": "agent",
+              "label": "Vision Agent",
+              "sublabel": "26x stream",
+              "icon": "eye",
+              "tier": 2,
+              "highlight": true
+            },
+            {
+              "id": "gui",
+              "label": "Visual Menus",
+              "sublabel": "Built for fingers",
+              "icon": "layout",
+              "tier": 3,
+              "highlight": true
+            },
+            {
+              "id": "core",
+              "label": "App Logic",
+              "sublabel": "Actual software",
+              "icon": "server",
+              "tier": 4,
+              "highlight": false
+            }
+          ],
+          "edges": [
+            {
+              "source": "intent",
+              "target": "agent",
+              "label": "voice",
+              "color": "cyan",
+              "animate": true
+            },
+            {
+              "source": "agent",
+              "target": "gui",
+              "label": "clicks",
+              "color": "amber",
+              "animate": true
+            },
+            {
+              "source": "gui",
+              "target": "core",
+              "label": "slow layer",
+              "color": "crimson",
+              "animate": true
+            }
+          ],
+          "focus_node_id": "gui",
+          "caption": "Visual menus built for human fingers are now the slowest layer in the stack."
+        }
+      },
+      "broll_query": "",
+      "start_sec": 193.63,
+      "duration_sec": 12.31,
       "broll_asset": null,
       "broll_attribution": null,
       "broll_source_url": null
     },
     {
       "scene_id": 18,
-      "chapter_title": "THE VOICE OF MANDY",
-      "narration_text": "The woman behind Mandy is actor Lexie Shoaibi, who did both the voice and motion capture. After launch, she revealed it on Instagram and challenged players to find her.",
-      "visual_archetype": "DOCUMENTARY_ARCHIVE",
-      "camera_movement": "pan_right",
-      "hud_metrics": [
-        {
-          "label": "Distance to Mandy",
-          "value": "Revisitable",
-          "delta": null
-        },
-        {
-          "label": "Clues Found",
-          "value": "4",
-          "delta": null
-        },
-        {
-          "label": "Rockstar Confirmed",
-          "value": "NO",
-          "delta": null
-        }
-      ],
-      "visual_elements": [
-        {
-          "element_type": "stat_card",
-          "headline": "Voice + mocap",
-          "subtext": "Lexie Shoaibi plays Mandy",
-          "badge": null,
-          "highlight_color": "cyan"
-        }
-      ],
-      "callout_keywords": [
-        "Lexie Shoaibi",
-        "motion capture",
-        "Instagram"
-      ],
-      "illustration": {
-        "kind": "concept_flow",
-        "world": null,
-        "flow": {
-          "title": "THE VOICE OF MANDY",
-          "nodes": [
-            {
-              "id": "n0",
-              "label": "Voice + mocap",
-              "sublabel": "",
-              "icon": "circle-dot",
-              "tier": 1,
-              "highlight": false
-            },
-            {
-              "id": "n1",
-              "label": "Revisitable",
-              "sublabel": "",
-              "icon": "table",
-              "tier": 2,
-              "highlight": false
-            },
-            {
-              "id": "n2",
-              "label": "NO",
-              "sublabel": "",
-              "icon": "circle-dot",
-              "tier": 3,
-              "highlight": false
-            },
-            {
-              "id": "n3",
-              "label": "Lexie Shoaibi",
-              "sublabel": "",
-              "icon": "circle-dot",
-              "tier": 4,
-              "highlight": true
-            }
-          ],
-          "edges": [
-            {
-              "source": "n0",
-              "target": "n1",
-              "label": "",
-              "color": "cyan",
-              "animate": true
-            },
-            {
-              "source": "n1",
-              "target": "n2",
-              "label": "",
-              "color": "emerald",
-              "animate": true
-            },
-            {
-              "source": "n2",
-              "target": "n3",
-              "label": "",
-              "color": "amber",
-              "animate": true
-            }
-          ],
-          "focus_node_id": null,
-          "caption": ""
-        }
-      },
-      "broll_query": "motion capture studio actor",
-      "start_sec": 210.6,
-      "duration_sec": 11.15,
-      "broll_asset": null,
-      "broll_attribution": null,
-      "broll_source_url": null
-    },
-    {
-      "scene_id": 19,
-      "chapter_title": "A BREAKOUT CHARACTER",
-      "narration_text": "Step back: one mission, no trailer, no screenshots, and she still became a breakout. One outlet reads it as Rockstar's signal that side characters should be as interesting as the leads.",
-      "visual_archetype": "NARRATIVE_STORYBOARD",
-      "camera_movement": "slow_zoom_out",
-      "hud_metrics": [
-        {
-          "label": "Distance to Mandy",
-          "value": "Revisitable",
-          "delta": null
-        },
-        {
-          "label": "Clues Found",
-          "value": "4",
-          "delta": null
-        },
-        {
-          "label": "Rockstar Confirmed",
-          "value": "NO",
-          "delta": null
-        }
-      ],
-      "visual_elements": [
-        {
-          "element_type": "stat_card",
-          "headline": "0 trailers → top trend",
-          "subtext": "Mandy's launch-day rise",
-          "badge": null,
-          "highlight_color": "emerald"
-        }
-      ],
-      "callout_keywords": [
-        "breakout",
-        "no trailer",
-        "side characters"
-      ],
-      "illustration": {
-        "kind": "concept_flow",
-        "world": null,
-        "flow": {
-          "title": "A BREAKOUT CHARACTER",
-          "nodes": [
-            {
-              "id": "n0",
-              "label": "0 trailers → top trend",
-              "sublabel": "",
-              "icon": "flag",
-              "tier": 1,
-              "highlight": false
-            },
-            {
-              "id": "n1",
-              "label": "Revisitable",
-              "sublabel": "",
-              "icon": "table",
-              "tier": 2,
-              "highlight": false
-            },
-            {
-              "id": "n2",
-              "label": "NO",
-              "sublabel": "",
-              "icon": "circle-dot",
-              "tier": 3,
-              "highlight": false
-            },
-            {
-              "id": "n3",
-              "label": "breakout",
-              "sublabel": "",
-              "icon": "circle-dot",
-              "tier": 4,
-              "highlight": true
-            }
-          ],
-          "edges": [
-            {
-              "source": "n0",
-              "target": "n1",
-              "label": "",
-              "color": "cyan",
-              "animate": true
-            },
-            {
-              "source": "n1",
-              "target": "n2",
-              "label": "",
-              "color": "emerald",
-              "animate": true
-            },
-            {
-              "source": "n2",
-              "target": "n3",
-              "label": "",
-              "color": "amber",
-              "animate": true
-            }
-          ],
-          "focus_node_id": null,
-          "caption": ""
-        }
-      },
-      "broll_query": "people playing video games",
-      "start_sec": 222.17,
-      "duration_sec": 11.92,
-      "broll_asset": null,
-      "broll_attribution": null,
-      "broll_source_url": null
-    },
-    {
-      "scene_id": 20,
-      "chapter_title": "THE REVOLVING DOOR",
-      "narration_text": "So here's your puzzle: a neighbor called her house a revolving door. If visitors keep coming in... where do they go? Red herring, or the Keys' best-kept secret? Comment your theory.",
+      "chapter_title": "THE INTERFACE ARMS RACE",
+      "narration_text": "So here is the game-theory twist. When AI clicks 26 times faster than humans, will apps delete their buttons for AI... or add artificial friction to block bots? Drop your prediction below.",
       "visual_archetype": "KINETIC_MINIMALIST",
-      "camera_movement": "slow_zoom_in",
+      "camera_movement": "static_focus",
       "hud_metrics": [
         {
-          "label": "Distance to Mandy",
-          "value": "Revisitable",
+          "label": "Speed Gain",
+          "value": "26x vs Friction",
+          "delta": "ARMS RACE"
+        },
+        {
+          "label": "Task Time",
+          "value": "Undecided",
           "delta": null
         },
         {
-          "label": "Clues Found",
-          "value": "4",
-          "delta": null
-        },
-        {
-          "label": "Rockstar Confirmed",
-          "value": "NO",
-          "delta": null
-        },
-        {
-          "label": "Verdict",
-          "value": "???",
-          "delta": "YOU DECIDE"
+          "label": "Bottleneck",
+          "value": "Incentives",
+          "delta": "YOUR CALL"
         }
       ],
       "visual_elements": [
         {
-          "element_type": "quote_callout",
-          "headline": "Revolving door",
-          "subtext": "What a neighbor says about Mandy's house",
-          "badge": null,
-          "highlight_color": "violet"
-        },
-        {
-          "element_type": "stat_card",
-          "headline": "Your verdict?",
-          "subtext": "Red herring or secret?",
-          "badge": "COMMENT BELOW",
+          "element_type": "comparison_split",
+          "headline": "Headless APIs vs Anti-Bot Walls",
+          "subtext": "Which equilibrium dominates computing by 2030?",
+          "badge": "DEBATE",
           "highlight_color": "violet"
         }
       ],
       "callout_keywords": [
-        "revolving door",
-        "Red herring",
-        "Comment your theory"
+        "game-theory twist",
+        "delete their buttons",
+        "artificial friction"
       ],
       "illustration": {
         "kind": "concept_flow",
         "world": null,
         "flow": {
-          "title": "THE REVOLVING DOOR",
+          "title": "Two Future Equilibria",
           "nodes": [
             {
-              "id": "n0",
-              "label": "Revolving door",
-              "sublabel": "",
-              "icon": "circle-dot",
+              "id": "swarm",
+              "label": "26x AI Agents",
+              "sublabel": "Skydive & rivals",
+              "icon": "zap",
               "tier": 1,
-              "highlight": false
+              "highlight": true
             },
             {
-              "id": "n1",
-              "label": "Your verdict?",
-              "sublabel": "",
-              "icon": "circle-dot",
+              "id": "open",
+              "label": "Headless Apps",
+              "sublabel": "Buttons vanish",
+              "icon": "network",
               "tier": 2,
               "highlight": false
             },
             {
-              "id": "n2",
-              "label": "Revisitable",
-              "sublabel": "",
-              "icon": "table",
-              "tier": 3,
+              "id": "wall",
+              "label": "Anti-Bot Walls",
+              "sublabel": "Engineered friction",
+              "icon": "lock",
+              "tier": 2,
               "highlight": false
-            },
-            {
-              "id": "n3",
-              "label": "NO",
-              "sublabel": "",
-              "icon": "circle-dot",
-              "tier": 4,
-              "highlight": true
             }
           ],
           "edges": [
             {
-              "source": "n0",
-              "target": "n1",
-              "label": "",
-              "color": "cyan",
-              "animate": true
-            },
-            {
-              "source": "n1",
-              "target": "n2",
-              "label": "",
+              "source": "swarm",
+              "target": "open",
+              "label": "cooperate",
               "color": "emerald",
               "animate": true
             },
             {
-              "source": "n2",
-              "target": "n3",
-              "label": "",
-              "color": "amber",
+              "source": "swarm",
+              "target": "wall",
+              "label": "defect",
+              "color": "crimson",
               "animate": true
             }
           ],
-          "focus_node_id": null,
-          "caption": ""
+          "focus_node_id": "swarm",
+          "caption": "Will software cooperate with high-speed agents or erect new walls to slow them down?"
         }
       },
-      "broll_query": "revolving door entrance",
-      "start_sec": 234.51,
-      "duration_sec": 11.92,
+      "broll_query": "",
+      "start_sec": 206.36,
+      "duration_sec": 12.31,
       "broll_asset": null,
       "broll_attribution": null,
       "broll_source_url": null
     }
   ],
   "words": [],
-  "total_duration_sec": 246.85,
+  "total_duration_sec": 219.09,
   "video_format": "landscape",
   "source_urls": [
-    "https://consolepcgaming.com/how-to-complete-pipework-and-read-mandys-clues-in-gta-6/",
-    "https://www.videogameschronicle.com/guide/gta-6-pipework-mission-walkthrough/",
-    "https://www.videogameschronicle.com/guide/gta-6-mandy-explained-can-you-romance-mandy-in-gta-6/",
-    "https://gta.wiki/w/Mandy",
-    "https://gta.fandom.com/wiki/Mandy_(GTA_6)",
-    "https://thebasedotaku.com/guides/gta-6-mandys-house-location-uncovering-secrets/",
-    "https://gamerblurb.com/articles/gta-6-many-house-location",
-    "https://gamingpromax.com/gta-6-pipework-walkthrough/",
-    "https://outputlag.com/guides/gta-6-characters/",
-    "https://www.gtabites.com/news/gta-6-mandy-pipework",
-    "https://www.unilad.com/technology/gta-6-fans-discovered-mandy-and-girlfriends-are-already-worried-717014-20261118",
-    "https://www.vice.com/en/article/gta-6-mandy-actor-lexie-shoaibi/",
-    "https://thedirect.com/article/gta-6-mandy-voice-mocap-actress-video",
-    "https://www.shacknews.com/article/151406/safehouse-repairs-gta6",
-    "https://newsable.asianetnews.com/technology/why-is-mandy-trending-in-gta-6-jason-duval-interaction-with-her-sparks-online-buzz-articleshow-vqd5hv5",
-    "https://games.gg/grand-theft-auto-vi/guides/who-is-mandy-in-gta-6/",
-    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mandy-sink/",
-    "https://thegameswiki.com/gta6/wiki/leonida-keys/history/09aac955-6a72-4683-878c-ac45e98dcefd"
+    "[https://openai.com/index/meet-skydive/](https://openai.com/index/meet-skydive/)",
+    "[https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac)",
+    "[https://openai.com/index/openai-acquires-software-applications-incorporated/](https://openai.com/index/openai-acquires-software-applications-incorporated/)",
+    "[https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/)",
+    "[https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime](https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime)"
   ]
 }
